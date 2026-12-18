@@ -1,16 +1,29 @@
-## Hi there 👋
+# Morning, I'm ParisKoala
 
-<!--
-**ParisKoala/ParisKoala** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security researcher · Vietnamese & Romanian speaker
 
-Here are some ideas to get you started:
+I'm a security researcher. Lifelong learner. Writing from Calgary Canada.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## A few things about me
+
+- 📍 Based in Calgary Canada
+- 🔭 Currently building a local-first app
+- 🎯 Interested in testing and open source
+- 🌱 Learning Vietnamese and Bulgarian
+
+## Random fact
+
+- ⚡ I have rewritten this README more than once.
+
+## Things I'm into
+
+- testing
+- open source
+- APIs
+
+## Beyond code
+
+- Into street photography and sci-fi novels
+- Trying to keep the plants alive
+
+_That's all for now — have a great day._
